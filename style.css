@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff5f8;
+}
+
+
+
+/* Navbar */
+.navbar {
+  background-color: black;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 50px;
+}
+
+
+.logo {
+  color: hotpink;
+  font-size: 32px;
+}
+
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.nav-links li:hover {
+  color: hotpink;
+}
+
+
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 80px 50px;
+  gap: 40px;
+}
+
+
+.hero-text h2 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+
+.hero-text span {
+  color: hotpink;
+}
+
+
+.hero-text p {
+  font-size: 20px;
+  color: gray;
+
+  margin-bottom: 30px;
+}
+
+
+.hero-text button {
+  background-color: hotpink;
+  color: white;
+
+  border: none;
+  padding: 15px 35px;
+
+  border-radius: 30px;
+  font-size: 18px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.hero-text button:hover {
+  background-color: deeppink;
+}
+
+
+.hero img {
+  width: 450px;
+  border-radius: 25px;
+}
+
+
+
+/* Products Section */
+.products {
+  padding: 50px;
+}
+
+
+.products h2 {
+  text-align: center;
+  font-size: 45px;
+
+  color: hotpink;
+  margin-bottom: 50px;
+}
+
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+
+.card {
+  background-color: white;
+  width: 300px;
+
+  border-radius: 20px;
+  overflow: hidden;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  transition: 0.3s;
+}
+
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+.card img {
+  width: 100%;
+  height: 300px;
+
+  object-fit: cover;
+}
+
+
+.card-content {
+  padding: 20px;
+}
+
+
+.card-content h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+
+.card-content p {
+  color: hotpink;
+  font-size: 22px;
+
+  margin-bottom: 20px;
+}
+
+
+.card-content button {
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  background-color: black;
+  color: white;
+
+  border-radius: 10px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.card-content button:hover {
+  background-color: hotpink;
+}
+
+
+
+/* Footer */
+footer {
+  background-color: black;
+  color: white;
+
+  text-align: center;
+  padding: 25px;
+
+  margin-top: 50px;
+}
